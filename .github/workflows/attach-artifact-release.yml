@@ -7,9 +7,10 @@ permissions:
   
 on:
   workflow_dispatch:
-  pull_request:
-    types:
-      - closed
+  # Merged code only: a closed PR runs its own workflow file, with the signing key (TECHOPS-1300).
+  push:
+    branches:
+      - main
 
 jobs:
   attach-to-release:
