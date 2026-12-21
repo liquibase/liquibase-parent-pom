@@ -80,7 +80,7 @@ jobs:
           done
 
       - name: Get the GPG signing key from vault
-        uses: liquibase/build-logic/.github/actions/setup-aws-vault@2003fece51886ec69cda3df1cb4520b3ceeb2e0c # main
+        uses: liquibase/build-logic/.github/actions/setup-aws-vault@3ffcba52b355eee916cc8d51e2aafe120c0ee404 # main
         with:
           group: gpg-signing
           role-arn: ${{ secrets.VAULT_GROUPED_GPG_SIGNING_ROLE_ARN }}
